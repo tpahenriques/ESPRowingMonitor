@@ -111,3 +111,4 @@ test/calibration/**/output/*
 !src/profiles/oldDanube.rower-profile.h
 !src/profiles/oldDanubeCompact.rower-profile.h
 !src/profiles/kettlerStroker.rower-profile.h
+!src/profiles/xebexAR2G6.rower-profile.h
